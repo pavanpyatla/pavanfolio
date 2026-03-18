@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { certifications } from '../../data/portfolio';
-import { Award, ExternalLink } from 'lucide-react';
+import { Award } from 'lucide-react';
 
 const Certifications: React.FC = () => {
   return (
