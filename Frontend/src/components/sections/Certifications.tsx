@@ -39,7 +39,7 @@ const Certifications: React.FC = () => {
             >
               {/* Background gradient */}
               <div
-                className={`absolute inset-0 bg-gradient-to-br ${cert.color} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
+                className={`absolute inset-0 bg-gradient-to-br ${cert.color} opacity-0 group-hover:opacity-5 transition-opacity duration-300 pointer-events-none`}
               />
 
               <div>

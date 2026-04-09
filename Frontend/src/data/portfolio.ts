@@ -160,7 +160,7 @@ export const certifications: Certification[] = [
     icon: '☁️',
     color: 'from-red-500 to-rose-600',
     year: 'Mar 2026',
-    fileUrl: '/certificates/AI.pdf', // Assuming AI.pdf is related or just keeping it
+    fileUrl: '/certificates/Oracle%20AI.pdf',
   },
   {
     title: 'Data Structures & Algorithms',
@@ -176,7 +176,7 @@ export const certifications: Certification[] = [
     icon: '💻',
     color: 'from-blue-400 to-cyan-500',
     year: '2024',
-    fileUrl: '/certificates/CPP neocolab.ai.pdf',
+    fileUrl: '/certificates/CPP%20neocolab.ai.pdf',
   },
   {
     title: 'Python Programming',
@@ -184,7 +184,7 @@ export const certifications: Certification[] = [
     icon: '🐍',
     color: 'from-yellow-400 to-amber-500',
     year: '2024',
-    fileUrl: '/certificates/Python Programming.pdf',
+    fileUrl: '/certificates/Python%20Programming.pdf',
   },
   {
     title: 'Database Management Systems',
@@ -192,15 +192,23 @@ export const certifications: Certification[] = [
     icon: '🗄️',
     color: 'from-emerald-500 to-teal-600',
     year: '2024',
-    fileUrl: '/certificates/DBMS.pdf',
+    fileUrl: '/certificates/oracle%20DBMS.pdf',
   },
   {
-    title: 'Artificial Intelligence Foundations',
+    title: 'Generative AI Foundations',
     issuer: 'neocolab.ai',
     icon: '🤖',
     color: 'from-blue-500 to-indigo-600',
     year: '2024',
-    fileUrl: '/certificates/AI.pdf',
+    fileUrl: '/certificates/Generative%20AI.pdf',
+  },
+  {
+    title: 'DTU Hackathon Participant',
+    issuer: 'DTU',
+    icon: '🏆',
+    color: 'from-orange-500 to-yellow-500',
+    year: '2024',
+    fileUrl: '/certificates/DTU%20Hackthon.pdf',
   },
   {
     title: 'Responsive Web Design Certification',
@@ -208,13 +216,13 @@ export const certifications: Certification[] = [
     icon: '🏅',
     color: 'from-blue-500 to-cyan-600',
     year: 'Oct 2023',
-    fileUrl: '/certificates/freecodecamp certificate.pdf',
+    fileUrl: '/certificates/freecodecamp%20certificate.pdf',
   },
 ];
 
 export const stats = [
   { label: 'Projects Built', value: '5+', icon: '🚀', color: 'text-accent-purple' },
-  { label: 'Certifications', value: '2', icon: '🏆', color: 'text-accent-pink' },
+  { label: 'Certifications', value: '8', icon: '🏆', color: 'text-accent-pink' },
   { label: 'Technologies', value: '15+', icon: '🛠️', color: 'text-accent-emerald' },
   { label: 'Hackathons', value: '1+', icon: '💡', color: 'text-accent-blue' },
 ];
